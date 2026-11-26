@@ -1,0 +1,22 @@
+# SSL private keys and certificates
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Authentication
+.htpasswd
+*.htpasswd
+
+# Environment files
+.env
+.env.*
+
+# Runtime files
+*.log
+*.pid
+
+# Archives
+*.tar
+*.tar.gz
+*.zip
